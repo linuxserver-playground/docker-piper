@@ -169,7 +169,8 @@ numpy                          2.5.5                                  python
 onnxruntime                    1.32.0                                 python                           
 openssl                        3.5.5-1ubuntu3.7                       deb                              
 openssl-provider-legacy        3.5.5-1ubuntu3.7                       deb                              
-packaging                      26.3                                   python          (+2 duplicates)  
+packaging                      26.3                                   python          (+1 duplicate)   
+packaging                      26.4                                   python                           
 passwd                         1:4.17.4-2ubuntu3                      deb                              
 pathvalidate                   3.3.1                                  python                           
 perl-base                      5.40.1-7ubuntu0.4                      deb                              
@@ -193,7 +194,7 @@ python3.14                     3.14.4-1ubuntu0.2                      deb
 python3.14-minimal             3.14.4-1ubuntu0.2                      deb                              
 python3.14-venv                3.14.4-1ubuntu0.2                      deb                              
 readline-common                8.3-4                                  deb                              
-regex                          2026.11.19                             python                           
+regex                          2026.11.23                             python                           
 requests                       2.34.2                                 python                           
 resolvelib                     1.2.1                                  python                           
 rich                           15.0.0                                 python                           
